@@ -1,0 +1,17 @@
+<div class="login-container">
+  <h2>Connexion</h2>
+  <form (ngSubmit)="login()">
+    <div>
+      <label>Nom d'utilisateur</label>
+      <input type="text" [(ngModel)]="username" name="username" required>
+    </div>
+    <div>
+      <label>Mot de passe</label>
+      <input type="password" [(ngModel)]="password" name="password" required>
+    </div>
+    <button type="submit">Se connecter</button>
+  </form>
+
+  <!-- Erreur -->
+  <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+</div>
